@@ -69,6 +69,7 @@ export function StatsScreen({ expenses, monthTotal }) {
             Add an expense to see your category breakdown.
           </Text>
         ) : (
+          // Displays a progress bar and amount spent for every category.
           categoryTotals
             .filter((category) => category.total > 0)
             .map((category) => (
