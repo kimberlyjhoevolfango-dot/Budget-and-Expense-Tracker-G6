@@ -35,6 +35,7 @@ export function HomeScreen({
   onStats,
 }) {
   // Add up the expenses for each date shown in the chart.
+  // Calculates the total expenses for each day.
   const chartTotals = chartDays.map((date) =>
     expenses
       .filter((expense) => expense.date === date)
