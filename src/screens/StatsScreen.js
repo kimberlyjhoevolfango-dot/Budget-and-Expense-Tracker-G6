@@ -41,6 +41,7 @@ export function StatsScreen({ expenses, monthTotal }) {
       <Text style={styles.helperText}>
         Insights from your spending this month.
       </Text>
+    // displays three stats cards:Daily Average,Highest Expense,Top Category.
       <View style={styles.statGrid}>
         <StatCard
           label="Daily average"
