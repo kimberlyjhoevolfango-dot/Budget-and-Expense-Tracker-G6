@@ -35,7 +35,8 @@ export function StatsScreen({ expenses, monthTotal }) {
   const average = monthTotal / new Date().getDate();
 
   return (
-    <>
+    <> 
+    // This code displays a statistics page header.
       <Header eyebrow="UNDERSTAND YOUR HABITS" title="Your stats" />
       <Text style={styles.helperText}>
         Insights from your spending this month.
